@@ -1,0 +1,6 @@
+[submodule "EmployeeManager--Backend"]
+	path = EmployeeManager--Backend
+	url = https://github.com/PrasanthKukkadapu/EmployeeManager--Backend.git
+[submodule "EmployeeManager--Frontend"]
+	path = EmployeeManager--Frontend
+	url = https://github.com/PrasanthKukkadapu/EmployeeManager--Frontend.git
